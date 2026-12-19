@@ -3,7 +3,7 @@
 Data science project — MScT Complex Systems Engineering, Centrale Méditerranée, 2026–2027.
 Author: Walid Hadouchane.
 
-Public repository: https://github.com/YOUR-USERNAME/industrial-accidents-france
+Public repository: https://github.com/whadouchane/industrial-accidents-france
 
 ## Research question
 
@@ -34,7 +34,7 @@ The raw files are stored in the repository and are not modified: all cleaning is
 Requirements: [uv](https://docs.astral.sh/uv/) and Git.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/industrial-accidents-france.git
+git clone https://github.com/whadouchane/industrial-accidents-france.git
 cd industrial-accidents-france
 uv sync
 uv run jupyter lab notebooks/analysis.ipynb

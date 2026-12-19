@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Jupyter and macOS
+.ipynb_checkpoints/
+.DS_Store
